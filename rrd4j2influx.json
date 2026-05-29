@@ -1,0 +1,10 @@
+{
+    "OpenHabServer":  "localhost",
+    "OpenHabPort":    8080,
+    "ServiceId":      "rrd4j",
+    "InfluxServer":   "localhost",
+    "InfluxPort":     8086,
+    "InfluxDatabase": "openhab_db",
+    "BatchSize":      500,
+    "SleepSeconds":   2
+}
